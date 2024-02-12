@@ -6,4 +6,4 @@
 * [Coronagraphs SG](https://github.com/HWO-GOMAP-Working-Groups/Technology/wiki/Coronagraphs-SG)
 * [Detectors SG](https://github.com/HWO-GOMAP-Working-Groups/Technology/wiki/Detectors-SG)
 * [UV Technology SG](https://github.com/HWO-GOMAP-Working-Groups/Technology/wiki/UV-Technology-SG)
-* [Cross-Cutting Technologies SG](https://github.com/HWO-GOMAP-Working-Groups/Technology/wiki/Cross-Cutting-Technologies-SG)
+* [Cross-Cutting Technologies SG](https://github.com/HWO-GOMAP-Working-Groups/Technology/wiki/Cross‐Cutting-Technologies-SG)
